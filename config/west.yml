@@ -2,10 +2,15 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: paugarcia32
+      url-base: https://github.com/paugarcia32
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: v0.3
       import: app/west.yml
+    - name: nice-view-strata
+      remote: paugarcia32
+      revision: corne
   self:
     path: config
